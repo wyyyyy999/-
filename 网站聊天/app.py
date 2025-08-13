@@ -19,6 +19,7 @@ st.set_page_config(
 # 标题
 st.title("💬 简易聊天室")
 st.write("无需登录，直接留言聊天吧！")
+st.write("Powered by WYH")
 
 # 加载消息
 def load_messages():
@@ -52,4 +53,5 @@ message = st.chat_input("输入你的消息...", key="message")
 
 if message and username:
     save_message(username, message)
+
     st.rerun()
